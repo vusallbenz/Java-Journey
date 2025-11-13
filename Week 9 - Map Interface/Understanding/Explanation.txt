@@ -1,0 +1,37 @@
+                      | - SortedMap(interface) | - NavigableMap(interface) | - TreeMap 
+                      |                           
+Map(interface)        | - HashMap | - LinkedHashMap
+                      | 
+                      | - Hashtable
+
+Maps revolve around two basic operations: get( ) and put( ):
+▪ To put a value into a map, use put(key, value)
+▪ To obtain a value, call get(key)
+
+For iterating through map:
+Set keys = someMap.keySet();
+Iterator it = keys.iterator();
+while (it.hasNext()) {
+Object key = it.next();
+Object value = someMap.get(key);
+}
+
+Some utility classes
+
+Arrays - methods: fill(for assing a value for elements of arrays), sort(sorting in ascending order) and equals();
+Collections - important method is sort()
+String Tokanizer(for splitting sentence to strings) - StringTokenizer helps realize the mentioned task:
+StringTokenizer(String str)
+StringTokenizer(String str, String delimiters)
+• The first constructor accepts a string and fetches parts(tokens) by space 
+delimiter.
+• The second constructor sets the delimiter symbol. It can be a single symbol 
+like “,” or set of delimiters like “,#_”. 
+
+StringTokenizer st = new StringTokenizer(“Hello World today is Monday”);
+while (st.hasMoreTokens()) {
+String word = st.nextToken();
+System.out.println(word);
+}
+
+

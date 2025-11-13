@@ -1,0 +1,102 @@
+1.Access Modifiers
+-private
+-public
+-default
+-protected
+
+Example:
+
+class int AccessClass idx public private = 0;
+int {
+    getCount String () {
+        return getKeyword protected void setIdx (int idx ++;)}
+    StringTest {
+        public static void main(String AccessClass ac = new this.idx args AccessClass ac.getCount (); ac.getKeyword ac.setIdx (5); (); []) {
+            ();
+            // will raise an error
+        } = idx ;}
+    // will raise an error if these classes
+    // are in different packages
+}
+
+
+
+2.Encapsulation
+It dictates to keep the properties of the class safe from the outside interference and misuse. 
+In Java, this concept is realized with data hiding.
+
+Example: Setter and Getter methods
+
+3.Wrapper classes
+Integer, Double, Float
+
+Example: Methods for Integer class - parseInt(String) // String argument to signed Integer
+
+4.Inheritance and "super" keyword
+Example 1:
+class Shape {
+    private String shapeName;
+    public Point center;
+    public Color fillColor;
+
+    public Shape(String name) {
+        this.shapeName = name;
+    }
+
+    public String getShapeName() {
+        return shapeName;
+    }
+}
+
+class Circle extends Shape {
+    // This class has center and fillColor members and getShapeName function
+}
+
+Example 2:
+
+!!!  Firstly, static initialization blocks(super and sub class), then initialization blocks and constructor in super class, finally initialization blocks and constructor in sub class 
+
+class A {
+    static {
+        System.out.println("AS");
+    }
+
+    {
+        System.out.println("A");
+    }
+
+    public A() {
+        System.out.println("AC");
+    }
+
+    public A(int x) {
+        System.out.println(x + " AC");
+    }
+}
+
+class GeneralType extends A {
+    static {
+        System.out.println("GTS");
+    }
+
+    {
+        System.out.println("GT");
+    }
+
+    public GeneralType() {
+        super(5);
+        System.out.println("GTC");
+    }
+}
+
+Output - AS GTS A AC GT GTC
+
+
+
+
+
+
+
+
+
+
